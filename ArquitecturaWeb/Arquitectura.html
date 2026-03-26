@@ -1,0 +1,392 @@
+<html>
+    <head>
+        <title> Coneptos de arquitectura web </title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    </head>
+    <body style="background-color: rgb(238, 239, 226);">
+        <h2 style="text-align: center; background-color: aliceblue; ">ARQUITECTURAS WEB</h2>
+        <br>
+        <div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="../ArquitecturaWeb/Imagenes/BannerArquitectura.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="../ArquitecturaWeb/Imagenes/Banner1.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="../ArquitecturaWeb/Imagenes/Bsckend_Frontend-convertido-a-1200x300.jpeg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+        <h2 style="text-align: center; background-color: aliceblue; margin-top: 10px; ">  Frontend y Backend</h2>
+        <p style="text-align: justify; margin-left: 30px; margin-right: 30px; font-style: italic;">
+            La arquitectura web se divide en Frontend (cliente, interfaz visual) 
+            y Backend (servidor, lógica y base de datos). El frontend, construido 
+            con HTML/CSS/JS, se ejecuta en el navegador para la experiencia de usuario,
+            mientras que el backend procesa datos y seguridad. Ambos se comunican mediante APIs.
+        </p>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    
+   <br>   
+<div class="container mt-4">
+
+  <div style="text-align:center;">
+    <h1 style="font-family:serif; color:#0D0D0D;">
+      <strong>Arquitecturas web(Frontend y Backend)</strong>
+    </h1>
+  </div>
+
+  <hr color="#027373">
+
+  <!--Forma inicial para el acordeon -->
+  <div class="accordion accordion-flush" id="accordionFlushExample" 
+    style="max-width: 1200px; margin: auto;">
+     
+    <!-- Acordion para monolitica-->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseOne" style="background-color:#8d8a4e; color:rgb(13, 14, 11); font-family:serif;">
+
+          <strong>Monolítica</strong>
+        </button>
+        </h2>
+        <div id="flush-collapseOne"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionFlushExample">
+          <div class="accordion-body">
+              La arquitectura monolítica es  <strong> un modelo de desarrollo en el que toda la aplicación web se construye como una sola unidad o bloque de código.</strong> , es decir que todos  los componentes de una aplicación web como:
+            <ul>
+              <li>La interfaz de usuario.</li>
+              <li>La lógica de negocio.</li>
+              <li>El acceso a la base de datos.</li>
+            </ul>
+              Están integrados en un único proyecto y se despliegan como una sola aplicación.
+              <br>
+              <br>
+              <div class="text-center">
+              <img src="../ArquitecturaWeb/Imagenes/Monolitica.png" width="500" height="300" style="border: 2px; border-color: black; align-self: self-end;">
+              </div  class="text-center">
+
+          </div>
+        </div>
+    </div>
+
+    <!--Acordeon para la arquitectura de microservicios-->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseTwo" style="background-color:#8d8a4e; color:black; font-family:serif;">
+            <strong>Microservicios</strong>
+          </button>
+        </h2>
+        <div id="flush-collapseTwo"
+             class="accordion-collapse collapse"
+             data-bs-parent="#accordionFlushExample">
+          <div class="accordion-body">
+            En el desarrollo web, la arquitectura de microservicios es  <strong>un enfoque donde una aplicación se divide en pequeños servicios independientes </strong>, cada uno encargado de una función específica del sistema.
+            <br>
+            <strong>Cada microservicio:</strong>
+            <br>
+            <ul>
+              <li>Tiene su propia lógica de negocio.</li>
+              <li>Puede tener su propia base de datos.</li>
+              <li>Se despliega de forma independiente.</li>
+              <li>Se comunica con otros servicios mediante APIs (normalmente HTTP/REST).</li>
+            </ul>
+            <br>
+            <div class="text-center" >
+            <img src="Imagenes/microservicios.png" width="500" height="300" style="border: 2px; border-color: black; align-self: self-end;">
+            </div class="text-center">
+          </div>
+        </div>
+      </div>
+
+    <!--Acordeon para la arquitectura sin servidor-->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseThree" style="background-color:#8d8a4e; color:black; font-family:serif;">
+            <strong>Sin servidor</strong>
+          </button>
+        </h2>
+        <div id="flush-collapseThree"
+             class="accordion-collapse collapse"
+             data-bs-parent="#accordionFlushExample">
+          <div class="accordion-body">
+            En el desarrollo web, la arquitectura sin servidor (Serverless) es <strong>un modelo donde el desarrollador no administra directamente los servidores </strong> ,en su lugar, un proveedor en la nube se encarga de la infraestructura y ejecuta el código solo cuando es necesario.Aunque el nombre dice “sin servidor”, sí existen servidores, pero están gestionados automáticamente por el proveedor,por ende:
+            <ul>
+              <li>No se administran servidores manualmente.</li>
+              <li>Ejecución basada en eventos (por ejemplo, cuando un usuario hace una solicitud).</li>
+              <li>Escalado automático.</li>
+              <li>Pago por uso (solo se paga cuando el código se ejecuta).</li>
+            </ul>
+            <br>
+            <div class="text-center">
+            <img src="Imagenes/serveles.webp" width="500" height="300" style="border: 2px; border-color: black; align-self: self-end;">
+            </div class="text-center">
+          </div>
+        </div>
+      </div>
+
+    <!--Separador de arquitecturas para backend -->
+<div style="text-align:center;">
+  <h1 style="font-family:serif; color:#0D0D0D;">
+    <strong>Arquitecturas web en backend</strong>
+  </h1>
+</div>
+
+<hr color="#027373">
+
+    <!--Acordeon para la arquitectura de tres capas-->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseFourt" style="background-color:#8d8a4e; color:black; font-family:serif;">
+           <strong>Arquitectura de tres capas</strong>
+          </button>
+        </h2>
+        <div id="flush-collapseFourt"
+             class="accordion-collapse collapse"
+             data-bs-parent="#accordionFlushExample">
+          <div class="accordion-body">
+           La arquitectura de tres capas es <strong> un modelo de diseño de software que divide una aplicación en tres niveles o capas independientes, cada una con una responsabilidad específica </strong> ,esto permite una mejor organización, mantenimiento y escalabilidad del sistema.
+           <br>
+           Las tres capas son:
+           <br>
+             <ol>
+              <li><strong>Capa de Presentación</strong></li>
+              Es la interfaz con la que interactúa el usuario.
+                <ul>  
+                  <li>Formularios.</li>
+                  <li>Botones.</li>
+                  <li>Páginas web.</li>
+                  <li>Aplicaciones móviles.</li>
+                </ul>
+               Aquí se usan tecnologías como HTML, CSS, JavaScript o frameworks de frontend.
+            
+
+            <br>
+            
+              <li><strong>Capa de Lógica de Negocio</strong></li>
+              También llamada capa de aplicación.
+                <ul>  
+                  <li>Procesa datos.</li>
+                  <li>Aplica reglas del negocio.</li>
+                  <li>Toma decisiones.</li>
+                </ul>
+               Por ejemplo, validar un usuario o calcular el total de una compra , y puede desarrollarse con frameworks como Spring Boot, Django o Laravel.
+            
+
+            <br>
+            
+              <li><strong>Capa de Datos</strong></li>
+              Se encarga de almacenar y gestionar la información.
+                <ul>  
+                  <li>Bases de datos.</li>
+                  <li>Consultas.</li>
+                  <li>Conexiones.</li>
+                </ul>
+              Ejemplos: MySQL, PostgreSQL, SQL Server, etc.
+            </ol>
+            <br>
+            <div class="text-center">
+            <img src="Imagenes/three_layers.gif" width="500" height="300" style="border: 2px; border-color: black; align-self: self-end;">
+            </div class="text-center">
+          </div>
+        </div>
+      </div>
+
+    <!--Acordeon para la arquitectura de modelo vista controlador-->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseFive"  style="background-color:#8d8a4e; color:black; font-family:serif;">
+           <strong>Modelo-Vista-Controlador</strong>
+          </button>
+        </h2>
+        <div id="flush-collapseFive"
+             class="accordion-collapse collapse"
+             data-bs-parent="#accordionFlushExample">
+          <div class="accordion-body">
+          El Modelo-Vista-Controlador (MVC) es <strong>un patrón de arquitectura que organiza una aplicación web en tres partes</strong> como lo son el modelo,vista y controlador , que cumplen la siguiente funcion:
+          <br>
+          <ul>
+            <li><strong>Modelo:</strong> Maneja los datos y la lógica.</li>
+            <li><strong>Vista:</strong> Muestra la información al usuario.</li>
+            <li><strong>Controlador:</strong> Recibe las acciones del usuario y conecta el Modelo con la Vista.</li>
+          </ul>
+         Esto permite que la aplicación sea más ordenada, fácil de mantener y escalable.
+         <br>
+         <div class="text-center">
+            <img src="Imagenes/vista-controlador.png" width="500" height="300" style="border: 2px; border-color: black; align-self: self-end;">
+            </div class="text-center">
+
+          </div>
+        </div>
+      </div>
+      <!--Arquitectura web para hexagonal -->
+      <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapseEight" style="background-color:#8d8a4e; color:black; font-family:serif;">
+           <strong>Arquitectura limpia/Hexagonal</strong>
+            </button>
+          </h2>
+          <div id="flush-collapseEight"
+               class="accordion-collapse collapse"
+               data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">
+          La arquitectura limpia, también conocida como arquitectura hexagonal, es <strong>un estilo de diseño de software que busca separar claramente las responsabilidades del sistema </strong> para hacerlo:
+          <ul>
+            <li>Mantenible.</li>
+            <li>Probable</li>
+            <li>Escalable</li> 
+          </ul>
+          En este modelo, el núcleo de la aplicación contiene la lógica de negocio pura, independiente de frameworks, bases de datos o interfaces de usuario.
+          <div class="text-center">
+              <img src="Imagenes/hexagonal.jpg" width="500" height="300" style="border: 2px; border-color: black; align-self: self-end;">
+          </div class="text-center">
+            </div>
+          </div>
+        </div>
+
+
+    <!--Separador de arquitecturas para frontend -->
+  <div style="text-align:center;">
+    <h1 style="font-family:serif; color:#0D0D0D;">
+      <strong>Arquitecturas web en frontend</strong>
+    </h1>
+  </div>
+
+  <!--Arquitectura web progresive-->
+  <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseSeven" style="background-color:#8d8a4e; color:black; font-family:serif;">
+          <strong>Progressive web applicattion</strong>
+          </button>
+        </h2>
+        <div id="flush-collapseSeven"
+             class="accordion-collapse collapse"
+             data-bs-parent="#accordionFlushExample">
+          <div class="accordion-body">
+        Una Progressive Web Application (PWA) o aplicación web progresiva es <strong> un tipo de aplicación web que combina lo mejor de las páginas web y las aplicaciones móviles nativas </strong> .Es decir, la abres desde el navegador pero ofrece funciones típicas de una aplicación instalada en tu celular o computador.No necesitas descargarla desde una tienda de aplicaciones, pero puedes:
+        <ul>
+          <li>Instalarla en tu dispositivo</li>
+          <li>Usarla sin internet (en muchos casos)</li>
+          <li>Recibir notificaciones</li>
+          <li>Abrirla en pantalla completa como una app</li>
+        </ul>
+        <div class="text-center">
+            <img src="Imagenes/pwa.png" width="500" height="300" style="border: 2px; border-color: black; align-self: self-end;">
+        </div class="text-center">
+
+			</div>
+        </div>
+      </div>
+
+
+    <!--acordeon para arquitectura de single page application -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseSix" style="background-color:#8d8a4e; color:black; font-family:serif;">
+          <strong>Single Page Aplicattion</strong>
+          </button>
+        </h2>
+        <div id="flush-collapseSix"
+          class="accordion-collapse collapse"
+          data-bs-parent="#accordionFlushExample">
+          <div class="accordion-body">
+          Una Single Page Application (SPA) o aplicación de <strong> una sola página es un tipo de aplicación web en la que toda la interacción ocurre dentro de una sola página web</strong>, sin que sea necesario recargarla completamente cada vez que el usuario navega o realiza una acción , es decir que  en  lugar de cargar páginas nuevas desde el servidor realiza los siguientes pasos:
+         <br>
+         <ol>
+           <li>El SPA actualiza dinámicamente.</li> 
+           <li>Luego utiliza el contenido usando JavaScript.</li>
+           <li>Crea una experiencia más rápida y fluida, similar a la de una aplicación de escritorio o móvil.</li>
+         </ol> 
+          <br>
+          <div class="text-center">
+            <img src="Imagenes/asp.svg" width="500" height="300" style="border: 2px; border-color: black; align-self: self-end;">
+          </div class="text-center">
+			  </div>
+      </div>
+    </div>
+
+
+      
+        </div>
+      </div>
+
+
+      
+    </div>
+  </div>
+</div>
+
+
+      
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <br>
+  <h2 style="color: black; margin-left: 30px; margin-right: 30px; text-align: center;">Aplicasiones para backend y frontend</h2>
+  <hr>
+  
+ 
+  
+
+ 
+
+  <div style="display: flex; gap: 50px ; justify-content: center;">
+    
+  <ul>
+    <h3>Tecnologias para Backend</h3>
+    <li>JavaScript </li>
+    <li>Python </li>
+    <li>Ruby </li>
+    <li>PHP</li>
+    <li>Java </li>
+    <li>C# </li>
+    <li>C++ </li>
+    <li>Perl </li>
+    <a href="https://blog.back4app.com/es/las-10-mejores-tecnologias-de-backend/">Visitar link</a>
+    
+  </ul>
+  
+
+  <ul>
+    <h3>Tecnologias para Frontend</h3>
+    <li>React </li>
+    <li>Vue.js </li>
+    <li>Angular </li>
+    <li>jQuery  B</li>
+    <li>Bootstrap </li>
+    <li>Materialize CSS </li>
+<a href="https://roadmap.sh/frontend/technologies">Visitar link</a>
+    
+  </ul>
+</div>
+</body>
+    
+</html>
